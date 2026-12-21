@@ -1,0 +1,29 @@
+A avaliação da aprendizagem no ensino superior costuma apoiar-se em
+instrumentos escritos, como provas dissertativas, resumos e trabalhos de
+conclusão de curso. Nos últimos anos, a difusão de modelos de linguagem de
+grande porte alterou esse cenário, porque textos fluentes passaram a ser
+produzidos em poucos segundos, sem que o avaliador consiga distinguir, pela
+leitura isolada, o que foi redigido pelo estudante e o que foi gerado por
+uma ferramenta automática. Diante disso, muitas instituições adotaram
+detectores de texto gerado por inteligência artificial como apoio à
+correção, tratando o escore devolvido pela ferramenta como indício de
+fraude acadêmica. O problema é que esses detectores também marcam textos
+humanos, sobretudo quando a escrita é formal, previsível e segue as
+convenções do gênero acadêmico. Um resumo bem estruturado, com frases
+curtas e vocabulário técnico repetido, pode parecer artificial justamente
+por cumprir o que se espera de um texto científico. Quando o alerta é
+tomado como prova, o estudante é acusado sem que exista evidência
+verificável, e o processo de avaliação perde legitimidade. Por isso, antes
+de qualquer medida, é necessário conhecer a margem de erro do instrumento
+naquele perfil de texto: quantos textos humanos comparáveis foram marcados,
+com qual incerteza, em qual versão da ferramenta e em que data a medição
+foi feita. Sem essas informações, o escore é um número sem contexto, e
+decidir com base nele transfere para um programa de terceiros uma
+responsabilidade que continua sendo da instituição e do avaliador. A
+auditoria estatística do alerta não resolve sozinha a questão da autoria,
+mas devolve ao processo aquilo que o escore isolado retira: a noção de
+incerteza, a possibilidade de contestação e o dever de procurar evidência
+independente antes de punir alguém. Esse cuidado vale ainda mais quando o estudante escreve em português como
+língua adicional, quando o texto foi traduzido ou revisado com apoio de
+ferramentas, ou quando a turma é pequena e qualquer acusação injusta atinge
+uma fração grande dos alunos avaliados naquele semestre letivo.
