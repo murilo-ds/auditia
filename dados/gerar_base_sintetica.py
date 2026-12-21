@@ -33,7 +33,7 @@ def gerar() -> list[dict]:
                 escore = rng.uniform(52, 74) if alarme else rng.uniform(2, 47)
             elif condicao == "ia_pura":
                 escore = rng.uniform(58, 99) if alarme else rng.uniform(8, 49)
-            else:  # ia_editada
+            else:
                 escore = rng.uniform(51, 92) if alarme else rng.uniform(5, 49)
             id_medicao = f"SINT-{condicao.upper()}-{i + 1:03d}"
             linhas.append({
