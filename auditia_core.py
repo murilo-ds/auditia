@@ -581,7 +581,7 @@ def _f_condicional(estrato: Estrato, escore_reportado: str) -> dict | None:
                 pass
     if len(escores) < 20:
         return None
-    # Evita comparar escalas incompatíveis (ex.: escore 0,82 em base 0–100).
+    # Evita comparar escalas incompatíveis (ex.: escore 0,82 em base 0-100).
     if max(escores) > 1.0 and 0.0 < x <= 1.0 and not _eh_pct:
         return None
     acima = sum(1 for e in escores if e >= x)

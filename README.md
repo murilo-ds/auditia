@@ -152,12 +152,10 @@ Fora da base, e por quê:
 
 Todas as linhas atuais têm aplicabilidade baixa para o perfil do MVP.
 GPTZero e ZeroGPT são os detectores da validação piloto planejada, ainda
-sem medições próprias; o ZeroGPT não foi validado por este projeto e
-nenhuma linha dele entra como estimativa.
+sem medições próprias.
 
-Para texto acadêmico em português, a base atual responde Indeterminado.
-Não é defeito do protótipo, é a lacuna que o projeto aponta. Sair do
-Indeterminado exige medir: corpus próprio com verdade-terreno, cerca de
+Para texto acadêmico em português, a base atual responde
+Indeterminado. Sair do Indeterminado exige medir: corpus próprio com verdade-terreno, cerca de
 100 textos humanos e 100 de IA por estrato prioritário, nos 2 detectores
 do piloto, em 3 datas, com consentimento e sem reter textos
 identificáveis.
@@ -233,7 +231,7 @@ na infraestrutura da instituição, finalidade definida, acesso restrito,
 prazo de retenção e consulta ao encarregado de dados e à procuradoria. O
 art. 20 da LGPD garante revisão de decisão tomada unicamente com base em
 tratamento automatizado; o laudo torna o critério explícito e contestável,
-não automatiza a punição. Isto não é parecer jurídico.
+não automatiza a punição.
 
 ## Limites
 

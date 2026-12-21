@@ -107,7 +107,7 @@ def grafico_vpp(resultado: dict):
     if not cenarios or tpr is None or fpr is None or ic is None:
         return None
     fig, ax = plt.subplots(figsize=(6, 3.2))
-    grade = [i / 200 for i in range(1, 101)]  # 0,5% a 50%
+    grade = [i / 200 for i in range(1, 101)]
     xs_grade = [p * 100 for p in grade]
     ys_ponto = [(vpp(tpr, fpr, p) or 0.0) * 100 for p in grade]
     ys_cons = [(vpp(tpr, ic[1], p) or 0.0) * 100 for p in grade]

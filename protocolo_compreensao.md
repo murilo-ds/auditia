@@ -1,6 +1,6 @@
 # Protocolo de validação de compreensão do laudo - AuditIA
 
-Protocolo pronto para aplicação. Etapa ainda pendente, não é resultado obtido.
+Protocolo para aplicação. Etapa pendente.
 
 ## Objetivo
 
